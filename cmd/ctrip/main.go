@@ -8,7 +8,7 @@ import (
 	"syscall"
 
 	"github.com/charmbracelet/fang"
-	"github.com/tamnd/ctrip-cli-cli/cli"
+	"github.com/tamnd/ctrip-cli/cli"
 )
 
 func main() {

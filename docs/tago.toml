@@ -7,4 +7,4 @@ theme       = "tago-doks"
 syntaxHighlight = "true"
 
 [params]
-github = "https://github.com/tamnd/ctrip-cli-cli"
+github = "https://github.com/tamnd/ctrip-cli"

@@ -1,0 +1,10 @@
+title       = "ctrip"
+baseURL     = "https://ctrip-cli-cli.tamnd.com/"
+description = "Search Ctrip hotels and destinations (携程)"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/ctrip-cli-cli"
